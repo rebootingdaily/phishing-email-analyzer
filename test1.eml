@@ -1,0 +1,12 @@
+From: "PayPal Support" <alerts@secure-example-pay.com>
+To: me@example.com
+Subject: Your account is locked - act now
+Date: Tue, 3 Nov 2026 09:15:00 +0800
+Authentication-Results: mx.example.com; spf=fail; dkim=none; dmarc=fail
+Content-Type: text/html
+
+<html><body>
+<p>Dear customer, your account has been locked.</p>
+<p><a href="http://login.example.net/verify">https://www.paypal.com/verify</a></p>
+<p>Verify within 24 hours or your account will be closed.</p>
+</body></html>
